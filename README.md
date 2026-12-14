@@ -74,3 +74,17 @@
 - AI agents and automation
 - Go backends and self-hosted infra
 - Systematic trading (XAUUSD)
+
+## Featured projects
+
+- [**Noir Company**](https://github.com/SofyanEkaFebriyanto/noir-company) — 18 autonomous AI division heads that talk, delegate, and execute real work in a fenced sandbox (Python stdlib only).
+- [**opc-ulmt**](https://github.com/SofyanEkaFebriyanto/opc-ulmt) — see OpenCode's real free-message meter, watch the log for the limit, and rotate your device identity and network exit.
+- [**Noir Studio Content Engine**](https://github.com/SofyanEkaFebriyanto/noirstudio-content-engine) — turn one TypeScript episode spec into a voiced, captioned, loudness-mastered social film (Remotion).
+- [**vibe-portofolio**](https://github.com/SofyanEkaFebriyanto/vibe-portofolio) — personal website at [sefy.my.id](https://sefy.my.id): portfolio, MDX notes, projects, bilingual resume (Next.js, Tailwind, Motion).
+- [**Noirskala**](https://github.com/SofyanEkaFebriyanto/Noirskala) — AI autonomous penetration-testing system: Go backend + Next.js frontend.
+- [**url-shortener**](https://github.com/SofyanEkaFebriyanto/url-shortener) — URL shortener + analytics dashboard in Go (Gin/GORM) and React (Vite).
+
+## Elsewhere
+
+- Portfolio & resume: [sefy.my.id](https://sefy.my.id)
+- Contributions and ideas are welcome on any public repo — start with the **Discussions** tab or the Contributing guide in each repository.
